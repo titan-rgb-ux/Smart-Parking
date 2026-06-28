@@ -1,0 +1,49 @@
+{
+  "model": "Random Forest",
+  "accuracy": 96.6,
+  "roc_auc": 0.9868,
+  "trainingRecords": 618,
+  "lastTrained": "2026-06-15T15:56:48.324398",
+  "slots": [
+    "A-01",
+    "A-02"
+  ],
+  "predictionTarget": "Parking Occupancy",
+  "features": [
+    "hour",
+    "day",
+    "month",
+    "weekday",
+    "is_weekend",
+    "slot_encoded",
+    "previous_status",
+    "event_count_per_slot"
+  ],
+  "confusionMatrix": {
+    "TN": 303,
+    "FP": 7,
+    "FN": 14,
+    "TP": 294
+  },
+  "crossValidation": {
+    "mean": 88.83,
+    "std": 2.68,
+    "scores": [
+      90.32,
+      92.74,
+      84.68,
+      87.8,
+      88.62
+    ]
+  },
+  "featureImportance": {
+    "hour": 3.74,
+    "day": 2.49,
+    "month": 0.0,
+    "weekday": 1.71,
+    "is_weekend": 0.29,
+    "slot_encoded": 7.02,
+    "previous_status": 58.2,
+    "event_count_per_slot": 26.54
+  }
+}

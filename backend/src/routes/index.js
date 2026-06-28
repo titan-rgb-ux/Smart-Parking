@@ -1,0 +1,22 @@
+import { Router } from "express";
+import healthRouter from "./health.js";
+import slotsRouter from "./slots.js";
+import statsRouter from "./stats.js";
+import activityRouter from "./activity.js";
+import sensorRouter from "./sensor.js";
+import predictRouter from "./predict.js";
+import peakHourRouter from "./peakHour.js";
+import mostUsedSlotRouter from "./mostUsedSlot.js";
+import modelInfoRouter from "./modelInfo.js";
+
+const router = Router();
+router.use(healthRouter);
+router.use(slotsRouter);
+router.use(statsRouter);
+router.use(activityRouter);
+router.use(sensorRouter);
+router.use(predictRouter);
+router.use(peakHourRouter);
+router.use(mostUsedSlotRouter);
+router.use(modelInfoRouter);
+export default router;
